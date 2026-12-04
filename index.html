@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avengers: Doomsday · Fan Tribute</title>
+<meta name="description" content="An unofficial fan-made tribute site for Avengers: Doomsday, in cinemas 18 December 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<!-- 0. intro: reality unravels, then a white flash opens onto the hero -->
+<div id="intro">
+  <div class="intro-stage">
+    <h1 class="unravel" data-text="REALITY IS UNRAVELING">REALITY IS UNRAVELING</h1>
+    <p class="intro-sub">A fan-made tribute &middot; Avengers: Doomsday</p>
+  </div>
+  <div class="flash"></div>
+  <button class="skip" type="button">Skip intro</button>
+</div>
+
+<header class="nav">
+  <a class="brand" href="#top"><i></i>DOOMSDAY<b>FAN SITE</b></a>
+  <nav>
+    <a href="#top">Overview</a><a href="#heroes">Heroes</a><a href="#universe">Universe</a><a href="#timeline">Trailers</a><a href="#road">Road</a>
+  </nav>
+  <a class="cta" href="#finale">Get tickets</a>
+</header>
+
+<main>
+  <!-- Every video section is a scrub scene: it pins while you scroll, the scroll plays its clip (backwards too),
+       and when the clip reaches its last frame the page carries on. Its height comes from the clip length. -->
+  <!-- 1. hero: green blast, Doom walks, Doom opens his arms, and the title rises -->
+  <section id="top" class="hero scrub">
+    <div class="sticky">
+    <div class="slot" data-slot="hero" data-art="doom"></div>
+    <div class="shade"></div>
+    <div class="cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+    <div class="hero-copy reveal" data-in="0.4">
+      <p class="kicker">Section 01 &middot; The end of everything</p>
+      <h2 class="title-chrome">AVENGERS</h2>
+      <p class="title-sub">DOOMSDAY</p>
+      <p class="lede">One sovereign. Every world. No more second chances.</p>
+      <div class="countdown" aria-label="Countdown to release">
+        <div><b data-cd="d">00</b><span>Days</span></div>
+        <div><b data-cd="h">00</b><span>Hours</span></div>
+        <div><b data-cd="m">00</b><span>Minutes</span></div>
+        <div><b data-cd="s">00</b><span>Seconds</span></div>
+      </div>
+      <p class="date">In cinemas &middot; 18 December 2026</p>
+    </div>
+    </div>
+  </section>
+
+  <!-- 2. the six character cards orbiting a green ring -->
+  <section id="heroes" class="orbit-sec tall">
+    <div class="sticky">
+      <div class="sec-head"><p class="kicker">Section 02 &middot; The players</p><h3>Who stands at the end</h3></div>
+      <div class="orbit">
+        <div class="ring"></div><div class="ring-glow"></div>
+        <div class="cards">
+          <article class="card" data-i="0"><div class="slot" data-slot="card-doom" data-art="doom"></div><div class="card-txt"><h4>Doctor Doom</h4><p>Sovereign of Latveria. Scientist, sorcerer, and certain he alone can save the multiverse.</p></div></article>
+          <article class="card" data-i="1"><div class="slot" data-slot="card-thor" data-art="thor"></div><div class="card-txt"><h4>Thor</h4><p>The God of Thunder, carrying every loss since Asgard fell into one last storm.</p></div></article>
+          <article class="card" data-i="2"><div class="slot" data-slot="card-loki" data-art="loki"></div><div class="card-txt"><h4>Loki</h4><p>The god who holds the branches of time together, and knows what breaking them costs.</p></div></article>
+          <article class="card" data-i="3"><div class="slot" data-slot="card-steve" data-art="cap"></div><div class="card-txt"><h4>Steve Rogers</h4><p>The first Avenger. He found his peace. The end of the world found him anyway.</p></div></article>
+          <article class="card" data-i="4"><div class="slot" data-slot="card-ff" data-art="ff"></div><div class="card-txt"><h4>The Fantastic Four</h4><p>Earth's first family, arriving from a world that already survived one end.</p></div></article>
+          <article class="card" data-i="5"><div class="slot" data-slot="card-shuri" data-art="panther"></div><div class="card-txt"><h4>Shuri</h4><p>Black Panther and Wakanda's sharpest mind, guarding a kingdom built to outlast empires.</p></div></article>
+        </div>
+      </div>
+      <p class="orbit-name" aria-live="polite">Doctor Doom</p>
+    </div>
+  </section>
+
+  <!-- 3. spotlights -->
+  <section id="universe" class="spot scrub" data-tone="loki">
+    <div class="sticky">
+    <div class="slot" data-slot="loki" data-art="loki"></div><div class="shade"></div>
+    <div class="spot-copy reveal" data-in="0.25"><p class="kicker">Section 03 &middot; The keeper of time</p><h3 class="glow">LOKI</h3><p>Every branch, every timeline, held together by one god of mischief.</p></div>
+    </div>
+  </section>
+  <section class="spot scrub" data-tone="ff">
+    <div class="sticky">
+    <div class="slot" data-slot="ff" data-art="ff"></div><div class="shade"></div>
+    <div class="spot-copy right reveal" data-in="0.3"><p class="kicker">Earth-828</p><h3 class="glow blue">FANTASTIC FOUR</h3><p>Reed, Sue, Johnny and Ben cross over, and the fight is no longer just ours.</p></div>
+    </div>
+  </section>
+
+  <section class="panels-sec">
+    <div class="panels">
+      <div class="panel p1"><div class="slot" data-slot="panel-1" data-art="doom"></div></div>
+      <div class="panel p2"><div class="slot" data-slot="panel-2" data-art="cap"></div></div>
+      <div class="panel p3"><div class="slot" data-slot="panel-3" data-art="loki"></div></div>
+      <div class="halftone"></div>
+      <h3 class="comic">DOCTOR<br>DOOM</h3>
+      <p class="comic-tag">Lord of Latveria</p>
+    </div>
+  </section>
+
+  <!-- 4. the cinematic timeline: a film strip that slides as you scroll -->
+  <section id="timeline" class="strip-sec tall">
+    <div class="sticky">
+      <div class="strip-head"><p class="kicker">Section 04</p><h3>THE CINEMATIC TIMELINE</h3><div class="bar"><i></i></div></div>
+      <div class="strip">
+        <figure><div class="slot" data-slot="clip-1" data-art="space"></div><figcaption>The multiverse fractures</figcaption></figure>
+        <figure><div class="slot" data-slot="clip-2" data-art="doom"></div><figcaption>A new sovereign rises</figcaption></figure>
+        <figure><div class="slot" data-slot="clip-3" data-art="thor"></div><figcaption>Old gods return</figcaption></figure>
+        <figure><div class="slot" data-slot="clip-4" data-art="ff"></div><figcaption>Worlds collide</figcaption></figure>
+        <figure><div class="slot" data-slot="clip-5" data-art="cap"></div><figcaption>One last assembly</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Thor: lightning, the clash, then Doom's blast throws him down (three beats in one scrubbed scene) -->
+  <section class="spot scrub pinned" data-tone="thor">
+    <div class="sticky">
+      <div class="slot" data-slot="thor" data-art="thor"></div><div class="shade"></div>
+      <div class="beats">
+        <h3 class="glow ice beat" data-from="0" data-to="0.38">THOR<br>ENTERS THE FRAY</h3>
+        <h3 class="glow ice beat" data-from="0.42" data-to="0.7">THE GOD<br>OF THUNDER</h3>
+        <h3 class="glow beat" data-from="0.76" data-to="1.01">DOOM<br>STRIKES BACK</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="spot scrub" data-tone="cap">
+    <div class="sticky">
+    <div class="slot" data-slot="steve" data-art="cap"></div><div class="shade"></div>
+    <div class="spot-copy center reveal" data-in="0.3"><p class="kicker">Section 05 &middot; The return</p><h3 class="glow">THE FIRST<br>AVENGER RETURNS</h3><p>He handed over the shield. Now the shield needs him back.</p></div>
+    </div>
+  </section>
+
+  <!-- 6. the road to doomsday -->
+  <section id="road" class="road-sec tall">
+    <div class="sticky">
+      <div class="road">
+        <ol class="years"></ol>
+      </div>
+      <div class="road-title"><h3>THE ROAD<br>TO<br>DOOMSDAY</h3><p>Every hero, every world, every sacrifice. Eighteen years of stories have been building to this.</p></div>
+    </div>
+  </section>
+
+  <!-- 7. finale -->
+  <section id="finale" class="finale scrub">
+    <div class="sticky">
+    <div class="slot" data-slot="finale" data-art="doom"></div><div class="shade heavy"></div>
+    <div class="finale-copy reveal" data-in="0.55">
+      <p class="kicker">18 &middot; 12 &middot; 2026</p>
+      <h2 class="title-chrome big">AVENGERS</h2>
+      <p class="title-sub wide">DOOMSDAY</p>
+      <div class="btns"><a class="cta big" href="#finale">Get tickets</a><a class="ghost" href="#heroes">Meet the players</a></div>
+    </div>
+    <footer>Unofficial fan tribute. Not affiliated with or endorsed by Marvel Studios or Disney. All characters, names and footage belong to their owners.</footer>
+    </div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
